@@ -1,9 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://owzaina-dotcom.github.io/siyah-rooh-ka-sajda/</loc>
-  </url>
-  <url>
-    <loc>https://owzaina-dotcom.github.io/siyah-rooh-ka-sajda/author/</loc>
-  </url>
+  <url><loc>https://owzaina-dotcom.github.io/siyah-rooh-ka-sajda/</loc></url>
+  <url><loc>https://owzaina-dotcom.github.io/siyah-rooh-ka-sajda/author.html</loc></url>
 </urlset>
