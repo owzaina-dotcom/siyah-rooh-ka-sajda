@@ -2,4 +2,3 @@ User-agent: *
 Allow: /
 
 Sitemap: https://owzaina-dotcom.github.io/siyah-rooh-ka-sajda/sitemap.xml
-Sitemap: https://owzaina-dotcom.github.io/siyah-rooh-ka-sajda/sitemap.txt
